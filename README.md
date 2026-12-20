@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Kanban Temporal Sync (งาน 2)
 
 ส่วนหนึ่งของโครงการ Wall-to-Digital Kanban: รับ card list ของภาพกระดาน Kanban แต่ละวัน (จากงาน 1) แล้วตัดสินว่า note ใบไหน
@@ -113,3 +114,6 @@
 - การเก็บ/โหลดสถานะกระดานข้ามวัน (ตอนนี้อ่านทุกภาพในโฟลเดอร์รวดเดียวแล้วเริ่มจากศูนย์) รอตกลง schema กับงาน 3 (`schemas/board-state.schema.json` เป็นร่าง)
 - ทดลอง E4 (ข้อมูลจริง), E5 (เว้นหลายวัน), E6 (ปรับเกณฑ์ให้คนยืนยัน)
 - `tests/test_events.py` (กฎอนุมาน event ด้วย card-list ที่เขียนมือ), CI, ขั้นที่คนกดยืนยัน event จริง
+=======
+# AUCC-wall-to-digital-kanban-t2
+>>>>>>> 56e103c3495eb7c5814feece8089f65d144bedce

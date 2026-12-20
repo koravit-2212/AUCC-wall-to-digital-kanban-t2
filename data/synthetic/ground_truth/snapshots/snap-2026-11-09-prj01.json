@@ -1,0 +1,206 @@
+{
+ "snapshot_id": "snap-2026-11-09-prj01",
+ "captured_at": "2026-11-09T09:25:00+07:00",
+ "gap_days": 3,
+ "condition": "blurry",
+ "cards": [
+  {
+   "gt_card_id": "gt-card-001",
+   "label": "ci",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "backlog",
+   "last_column_id": "backlog",
+   "text": "ทำ CI pipeline",
+   "color": "blue",
+   "author": "member-02",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-002",
+   "label": "pay",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "backlog",
+   "last_column_id": "backlog",
+   "text": "เชื่อม payment",
+   "color": "yellow",
+   "author": "member-04",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-003",
+   "label": "dash",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "backlog",
+   "last_column_id": "backlog",
+   "text": "ออกแบบ UI dashboard",
+   "color": "yellow",
+   "author": "member-01",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-004",
+   "label": "login",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "doing",
+   "last_column_id": "doing",
+   "text": "หน้า login",
+   "color": "yellow",
+   "author": "member-01",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-005",
+   "label": "db",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "review",
+   "last_column_id": "review",
+   "text": "ออกแบบ DB",
+   "color": "yellow",
+   "author": "member-03",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-006",
+   "label": "repo",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "done",
+   "last_column_id": "done",
+   "text": "ตั้ง repo",
+   "color": "blue",
+   "author": "member-02",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-007",
+   "label": "test1",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "todo",
+   "last_column_id": "todo",
+   "text": "ทดสอบ",
+   "color": "green",
+   "author": "member-03",
+   "tags": [
+    "duplicate_text",
+    "same_text_same_color"
+   ]
+  },
+  {
+   "gt_card_id": "gt-card-008",
+   "label": "readme",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "todo",
+   "last_column_id": "todo",
+   "text": "เขียน README",
+   "color": "blue",
+   "author": "member-04",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-009",
+   "label": "api",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "review",
+   "last_column_id": "review",
+   "text": "เขียน API user",
+   "color": "yellow",
+   "author": "member-02",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-010",
+   "label": "bug1",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "doing",
+   "last_column_id": "doing",
+   "text": "แก้บั๊ก หน้า login",
+   "color": "pink",
+   "author": "member-03",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-011",
+   "label": "libx",
+   "on_wall": false,
+   "visible": false,
+   "column_id": null,
+   "last_column_id": "doing",
+   "text": "ลองใช้ lib X",
+   "color": "white",
+   "author": "member-01",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-012",
+   "label": "auth",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "review",
+   "last_column_id": "review",
+   "text": "รีวิวโค้ด auth",
+   "color": "yellow",
+   "author": "member-04",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-013",
+   "label": "meet",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "done",
+   "last_column_id": "done",
+   "text": "ประชุม kickoff",
+   "color": "white",
+   "author": "member-01",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-014",
+   "label": "test2",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "todo",
+   "last_column_id": "todo",
+   "text": "ทดสอบ",
+   "color": "green",
+   "author": "member-04",
+   "tags": [
+    "duplicate_text",
+    "same_text_same_color"
+   ]
+  },
+  {
+   "gt_card_id": "gt-card-015",
+   "label": "bug2",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "todo",
+   "last_column_id": "todo",
+   "text": "แก้บั๊ก",
+   "color": "pink",
+   "author": "member-01",
+   "tags": []
+  },
+  {
+   "gt_card_id": "gt-card-016",
+   "label": "bug3",
+   "on_wall": true,
+   "visible": true,
+   "column_id": "todo",
+   "last_column_id": "todo",
+   "text": "แก้บั๊ก หน้า register",
+   "color": "pink",
+   "author": "member-02",
+   "tags": []
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temporal-sync"
+version = "2.3.0"
+description = "Track 2 (Temporal Sync): จับคู่ card บนกระดาน Kanban ข้ามวัน แล้วออก event"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+[project.optional-dependencies]
+# เฉพาะ mock งาน 3 และชุดทดสอบ
+dev = ["jsonschema>=4.18", "pytest>=7", "pyyaml>=6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

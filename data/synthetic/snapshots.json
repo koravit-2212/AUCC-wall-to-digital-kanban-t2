@@ -1,0 +1,128 @@
+[
+ {
+  "index": 0,
+  "snapshot_id": "snap-2026-11-02-prj01",
+  "captured_at": "2026-11-02T09:21:00+07:00",
+  "gap_days": 0,
+  "condition": "good"
+ },
+ {
+  "index": 1,
+  "snapshot_id": "snap-2026-11-03-prj01",
+  "captured_at": "2026-11-03T09:07:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 2,
+  "snapshot_id": "snap-2026-11-04-prj01",
+  "captured_at": "2026-11-04T09:35:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 3,
+  "snapshot_id": "snap-2026-11-05-prj01",
+  "captured_at": "2026-11-05T09:04:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 4,
+  "snapshot_id": "snap-2026-11-06-prj01",
+  "captured_at": "2026-11-06T09:28:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 5,
+  "snapshot_id": "snap-2026-11-09-prj01",
+  "captured_at": "2026-11-09T09:25:00+07:00",
+  "gap_days": 3,
+  "condition": "blurry"
+ },
+ {
+  "index": 6,
+  "snapshot_id": "snap-2026-11-10-prj01",
+  "captured_at": "2026-11-10T09:11:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 7,
+  "snapshot_id": "snap-2026-11-11-prj01",
+  "captured_at": "2026-11-11T09:23:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 8,
+  "snapshot_id": "snap-2026-11-12-prj01",
+  "captured_at": "2026-11-12T09:03:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 9,
+  "snapshot_id": "snap-2026-11-13-prj01",
+  "captured_at": "2026-11-13T09:12:00+07:00",
+  "gap_days": 1,
+  "condition": "dim"
+ },
+ {
+  "index": 10,
+  "snapshot_id": "snap-2026-11-16-prj01",
+  "captured_at": "2026-11-16T09:33:00+07:00",
+  "gap_days": 3,
+  "condition": "good"
+ },
+ {
+  "index": 11,
+  "snapshot_id": "snap-2026-11-17-prj01",
+  "captured_at": "2026-11-17T09:22:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 12,
+  "snapshot_id": "snap-2026-11-18-prj01",
+  "captured_at": "2026-11-18T09:14:00+07:00",
+  "gap_days": 1,
+  "condition": "glare"
+ },
+ {
+  "index": 13,
+  "snapshot_id": "snap-2026-11-19-prj01",
+  "captured_at": "2026-11-19T09:06:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 14,
+  "snapshot_id": "snap-2026-11-20-prj01",
+  "captured_at": "2026-11-20T09:30:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 15,
+  "snapshot_id": "snap-2026-11-23-prj01",
+  "captured_at": "2026-11-23T09:35:00+07:00",
+  "gap_days": 3,
+  "condition": "dim"
+ },
+ {
+  "index": 16,
+  "snapshot_id": "snap-2026-11-24-prj01",
+  "captured_at": "2026-11-24T09:13:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ },
+ {
+  "index": 17,
+  "snapshot_id": "snap-2026-11-25-prj01",
+  "captured_at": "2026-11-25T09:32:00+07:00",
+  "gap_days": 1,
+  "condition": "good"
+ }
+]

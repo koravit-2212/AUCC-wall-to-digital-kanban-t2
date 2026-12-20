@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "snap-2026-12-10-prj01",
+  "base_snapshot_id": "snap-2026-12-09-prj01",
+  "processed_at": "2026-12-10T09:06:12+07:00",
+  "producer": {
+    "name": "temporal-sync",
+    "version": "2.0",
+    "params": {
+      "thr": 0.5,
+      "grace": 2
+    }
+  },
+  "events": [
+    {
+      "schema_version": "1.0",
+      "event_id": "evt-snap-2026-12-10-prj01-001",
+      "project_id": "prj01",
+      "board_id": "board-prj01",
+      "snapshot_id": "snap-2026-12-10-prj01",
+      "prev_snapshot_id": "snap-2026-12-09-prj01",
+      "occurred_at": "2026-12-10T09:05:00+07:00",
+      "recorded_at": "2026-12-10T09:06:12+07:00",
+      "type": "MOVED",
+      "card_id": "card-0007",
+      "note_id": "n-001",
+      "from_column_id": "todo",
+      "to_column_id": "doing",
+      "text_before": "ออกแบบ DB",
+      "text_after": "ออกแบบ DB",
+      "color": "yellow",
+      "match": {
+        "score": 0.91,
+        "cues": {
+          "text": 0.95,
+          "visual": 0.88,
+          "color": 1.0,
+          "position": 0.12
+        },
+        "runner_up_card_id": "card-0004",
+        "runner_up_score": 0.34,
+        "method": "hungarian-v1"
+      },
+      "confidence": 0.91,
+      "status": "applied",
+      "decision": {
+        "source": "auto"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "evt-snap-2026-12-10-prj01-002",
+      "project_id": "prj01",
+      "board_id": "board-prj01",
+      "snapshot_id": "snap-2026-12-10-prj01",
+      "prev_snapshot_id": "snap-2026-12-09-prj01",
+      "occurred_at": "2026-12-10T09:05:00+07:00",
+      "recorded_at": "2026-12-10T09:06:12+07:00",
+      "type": "NEW",
+      "card_id": "card-snap-2026-12-10-prj01-001",
+      "note_id": "n-002",
+      "to_column_id": "todo",
+      "text_after": "เขียน test",
+      "color": "pink",
+      "match": null,
+      "confidence": 0.58,
+      "status": "proposed",
+      "decision": {
+        "source": "auto"
+      }
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "evt-snap-2026-12-10-prj01-003",
+      "supersedes": "evt-snap-2026-12-09-prj01-003",
+      "project_id": "prj01",
+      "board_id": "board-prj01",
+      "snapshot_id": "snap-2026-12-09-prj01",
+      "prev_snapshot_id": "snap-2026-12-08-prj01",
+      "occurred_at": "2026-12-09T09:04:00+07:00",
+      "recorded_at": "2026-12-10T09:06:12+07:00",
+      "type": "MOVED",
+      "card_id": "card-0011",
+      "note_id": "n-009",
+      "from_column_id": "todo",
+      "to_column_id": "doing",
+      "text_before": "เขียน API",
+      "text_after": "เขียน API",
+      "color": "yellow",
+      "match": {
+        "score": 0.74,
+        "cues": {
+          "text": 1.0,
+          "visual": 0.7,
+          "color": 0.95,
+          "position": 0.02
+        },
+        "runner_up_card_id": null,
+        "runner_up_score": 0.2,
+        "method": "hungarian-v1"
+      },
+      "confidence": 0.74,
+      "status": "applied",
+      "decision": {
+        "source": "auto"
+      }
+    }
+  ],
+  "matches": [
+    {
+      "note_id": "n-001",
+      "card_id": "card-0007",
+      "score": 0.91
+    },
+    {
+      "note_id": "n-002",
+      "card_id": "card-snap-2026-12-10-prj01-001",
+      "score": 0.58
+    },
+    {
+      "note_id": "n-009",
+      "card_id": "card-0011",
+      "score": 0.74
+    }
+  ],
+  "warnings": [
+    "snap-2026-12-10-prj01: 1/12 note ใช้ลายมือไม่ได้ (ไม่พบไฟล์ embedding) -> ข้ามหลักฐานลายมือของ note นั้น"
+  ]
+}

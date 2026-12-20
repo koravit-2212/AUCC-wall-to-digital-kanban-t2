@@ -1,0 +1,2249 @@
+{
+ "schema_version": "1.0",
+ "snapshot": {
+  "snapshot_id": "snap-2026-12-06-prj05",
+  "project_id": "prj05",
+  "board_id": "board-prj05",
+  "captured_at": "2026-12-06T09:00:00+07:00",
+  "image": {
+   "uri": "raw/snap-2026-12-06-prj05.jpg",
+   "width": 1477,
+   "height": 1108,
+   "sha256": "47b5b3c99053a2da7e39f7fc36c0f0d7a3671eb6b5543b62315d7cab47cceb46"
+  },
+  "rectified_image": {
+   "uri": "rect/snap-2026-12-06-prj05.jpg",
+   "width": 1540,
+   "height": 1125,
+   "sha256": "b21189cb00484bba5572eda5ace142c9487369c18a27048a1b86378a76883ce6"
+  },
+  "models": {
+   "segmentation": "maskrcnn:best.pth+rectify-lines",
+   "ocr": "gemma-grid:google/gemma-4-31b-it:grid6",
+   "embedding": "simple-thumb-hist-v0"
+  }
+ },
+ "columns": [
+  {
+   "column_id": "backlog",
+   "name": "Backlog",
+   "order": 0,
+   "bbox": [
+    0.0,
+    0.2373,
+    0.296,
+    0.7618
+   ],
+   "confidence": 0.9
+  },
+  {
+   "column_id": "todo",
+   "name": "Todo",
+   "order": 1,
+   "bbox": [
+    0.2936,
+    0.2373,
+    0.1229,
+    0.7618
+   ],
+   "confidence": 0.9
+  },
+  {
+   "column_id": "doing",
+   "name": "Doing",
+   "order": 2,
+   "bbox": [
+    0.4145,
+    0.2373,
+    0.1366,
+    0.7618
+   ],
+   "confidence": 0.9
+  },
+  {
+   "column_id": "review",
+   "name": "Review",
+   "order": 3,
+   "bbox": [
+    0.543,
+    0.2373,
+    0.1442,
+    0.7618
+   ],
+   "confidence": 0.9
+  },
+  {
+   "column_id": "done",
+   "name": "Done",
+   "order": 4,
+   "bbox": [
+    0.6802,
+    0.2373,
+    0.3192,
+    0.7618
+   ],
+   "confidence": 0.9
+  }
+ ],
+ "cards": [
+  {
+   "note_id": "n-001",
+   "bbox": [
+    0.1005,
+    0.2324,
+    0.0677,
+    0.0732
+   ],
+   "polygon": [
+    [
+     0.1669,
+     0.2329
+    ],
+    [
+     0.1448,
+     0.232
+    ],
+    [
+     0.1097,
+     0.2347
+    ],
+    [
+     0.1071,
+     0.2667
+    ],
+    [
+     0.1045,
+     0.2844
+    ],
+    [
+     0.1,
+     0.2987
+    ],
+    [
+     0.1,
+     0.3022
+    ],
+    [
+     0.1019,
+     0.304
+    ],
+    [
+     0.1539,
+     0.2996
+    ],
+    [
+     0.1558,
+     0.296
+    ],
+    [
+     0.161,
+     0.264
+    ],
+    [
+     0.163,
+     0.2604
+    ],
+    [
+     0.1656,
+     0.2507
+    ],
+    [
+     0.1675,
+     0.2364
+    ]
+   ],
+   "rotation_deg": -1.3,
+   "color": {
+    "name": "blue",
+    "hex": "#BFDFE0"
+   },
+   "column_id": "backlog",
+   "column_confidence": 0.934,
+   "text": "เชื่อมต่อ Notion",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "เชื่อมต่อ Notion"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-001.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-001.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-002",
+   "bbox": [
+    0.1647,
+    0.23,
+    0.0634,
+    0.0698
+   ],
+   "polygon": [
+    [
+     0.2266,
+     0.2311
+    ],
+    [
+     0.2253,
+     0.2293
+    ],
+    [
+     0.1721,
+     0.2302
+    ],
+    [
+     0.1714,
+     0.2524
+    ],
+    [
+     0.1669,
+     0.2764
+    ],
+    [
+     0.1649,
+     0.296
+    ],
+    [
+     0.1909,
+     0.2969
+    ],
+    [
+     0.211,
+     0.2951
+    ],
+    [
+     0.2201,
+     0.2924
+    ],
+    [
+     0.2208,
+     0.2871
+    ],
+    [
+     0.2234,
+     0.28
+    ],
+    [
+     0.226,
+     0.2604
+    ],
+    [
+     0.2273,
+     0.2578
+    ]
+   ],
+   "rotation_deg": 0.68,
+   "color": {
+    "name": "pink",
+    "hex": "#E4BDC6"
+   },
+   "column_id": "backlog",
+   "column_confidence": 0.8879,
+   "text": "ทดสอบ OCR ภาษาไทย",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ทดสอบ OCR ภาษาไทย"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9994,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-002.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-002.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-003",
+   "bbox": [
+    0.224,
+    0.3248,
+    0.0597,
+    0.0776
+   ],
+   "polygon": [
+    [
+     0.2805,
+     0.3307
+    ],
+    [
+     0.2747,
+     0.3271
+    ],
+    [
+     0.2675,
+     0.3253
+    ],
+    [
+     0.2351,
+     0.328
+    ],
+    [
+     0.2273,
+     0.3298
+    ],
+    [
+     0.226,
+     0.3333
+    ],
+    [
+     0.226,
+     0.3609
+    ],
+    [
+     0.2234,
+     0.3938
+    ],
+    [
+     0.224,
+     0.4009
+    ],
+    [
+     0.2377,
+     0.4018
+    ],
+    [
+     0.2805,
+     0.3982
+    ],
+    [
+     0.2818,
+     0.3947
+    ],
+    [
+     0.2818,
+     0.3884
+    ],
+    [
+     0.2831,
+     0.3831
+    ],
+    [
+     0.2838,
+     0.3422
+    ],
+    [
+     0.2831,
+     0.336
+    ]
+   ],
+   "rotation_deg": 0.7,
+   "color": {
+    "name": "blue",
+    "hex": "#C5E0E2"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "จัดกลุ่ม Kanban Column",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "จัดกลุ่ม Kanban Column"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9998,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-003.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-003.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-004",
+   "bbox": [
+    0.0914,
+    0.4148,
+    0.0679,
+    0.0746
+   ],
+   "polygon": [
+    [
+     0.1584,
+     0.4169
+    ],
+    [
+     0.1461,
+     0.4151
+    ],
+    [
+     0.1019,
+     0.4178
+    ],
+    [
+     0.1032,
+     0.4311
+    ],
+    [
+     0.0987,
+     0.4524
+    ],
+    [
+     0.0968,
+     0.4569
+    ],
+    [
+     0.0942,
+     0.4729
+    ],
+    [
+     0.0916,
+     0.4809
+    ],
+    [
+     0.0916,
+     0.4862
+    ],
+    [
+     0.0948,
+     0.488
+    ],
+    [
+     0.1442,
+     0.488
+    ],
+    [
+     0.1468,
+     0.4836
+    ],
+    [
+     0.1474,
+     0.4782
+    ],
+    [
+     0.1519,
+     0.4631
+    ],
+    [
+     0.1519,
+     0.4587
+    ],
+    [
+     0.1539,
+     0.456
+    ],
+    [
+     0.1565,
+     0.4444
+    ],
+    [
+     0.1591,
+     0.4231
+    ]
+   ],
+   "rotation_deg": -0.66,
+   "color": {
+    "name": "pink",
+    "hex": "#EBC4CC"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "Crop & Rotate Note",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "Crop & Rotate Note"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "detection_confidence": 0.9997,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-004.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-004.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-005",
+   "bbox": [
+    0.2169,
+    0.4217,
+    0.0671,
+    0.0691
+   ],
+   "polygon": [
+    [
+     0.2292,
+     0.4213
+    ],
+    [
+     0.2279,
+     0.4329
+    ],
+    [
+     0.2266,
+     0.4356
+    ],
+    [
+     0.2266,
+     0.4391
+    ],
+    [
+     0.224,
+     0.4471
+    ],
+    [
+     0.2214,
+     0.4613
+    ],
+    [
+     0.2208,
+     0.4693
+    ],
+    [
+     0.2188,
+     0.4773
+    ],
+    [
+     0.2169,
+     0.4809
+    ],
+    [
+     0.2169,
+     0.4871
+    ],
+    [
+     0.2734,
+     0.488
+    ],
+    [
+     0.276,
+     0.4809
+    ],
+    [
+     0.2766,
+     0.4756
+    ],
+    [
+     0.2786,
+     0.472
+    ],
+    [
+     0.2831,
+     0.4498
+    ],
+    [
+     0.2838,
+     0.424
+    ],
+    [
+     0.274,
+     0.4213
+    ]
+   ],
+   "rotation_deg": 2.05,
+   "color": {
+    "name": "purple",
+    "hex": "#BBB4E3"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "รองรับ หลายบอร์ด",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "รองรับ หลายบอร์ด"
+    }
+   ],
+   "languages": [
+    "th"
+   ],
+   "detection_confidence": 0.9997,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-005.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-005.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-006",
+   "bbox": [
+    0.1573,
+    0.5057,
+    0.0606,
+    0.078
+   ],
+   "polygon": [
+    [
+     0.2156,
+     0.5084
+    ],
+    [
+     0.213,
+     0.5058
+    ],
+    [
+     0.1721,
+     0.5067
+    ],
+    [
+     0.1584,
+     0.5093
+    ],
+    [
+     0.1571,
+     0.5111
+    ],
+    [
+     0.1584,
+     0.5191
+    ],
+    [
+     0.1571,
+     0.5822
+    ],
+    [
+     0.2084,
+     0.5822
+    ],
+    [
+     0.2104,
+     0.5778
+    ],
+    [
+     0.2162,
+     0.5218
+    ]
+   ],
+   "rotation_deg": -0.65,
+   "color": {
+    "name": "green",
+    "hex": "#CBD9BF"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "เพิ่มระบบ Auto Update",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "เพิ่มระบบ Auto Update"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9997,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-006.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-006.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-007",
+   "bbox": [
+    0.2118,
+    0.5074,
+    0.064,
+    0.0756
+   ],
+   "polygon": [
+    [
+     0.2753,
+     0.5076
+    ],
+    [
+     0.2442,
+     0.5076
+    ],
+    [
+     0.2214,
+     0.5111
+    ],
+    [
+     0.2201,
+     0.5129
+    ],
+    [
+     0.2175,
+     0.5431
+    ],
+    [
+     0.2162,
+     0.5458
+    ],
+    [
+     0.2156,
+     0.5529
+    ],
+    [
+     0.2117,
+     0.5689
+    ],
+    [
+     0.2117,
+     0.5804
+    ],
+    [
+     0.2292,
+     0.5813
+    ],
+    [
+     0.239,
+     0.5796
+    ],
+    [
+     0.2506,
+     0.5796
+    ],
+    [
+     0.2662,
+     0.576
+    ],
+    [
+     0.2688,
+     0.5653
+    ],
+    [
+     0.2714,
+     0.544
+    ],
+    [
+     0.2753,
+     0.5253
+    ]
+   ],
+   "rotation_deg": -2.76,
+   "color": {
+    "name": "blue",
+    "hex": "#D0ECED"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "เปรียบเทียบ\nกับ Gemini",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "เปรียบเทียบ"
+    },
+    {
+     "text": "กับ Gemini"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-007.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-007.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-008",
+   "bbox": [
+    0.0926,
+    0.6939,
+    0.0671,
+    0.081
+   ],
+   "polygon": [
+    [
+     0.1045,
+     0.6942
+    ],
+    [
+     0.1039,
+     0.7102
+    ],
+    [
+     0.0987,
+     0.7378
+    ],
+    [
+     0.0974,
+     0.7404
+    ],
+    [
+     0.0968,
+     0.7476
+    ],
+    [
+     0.0922,
+     0.7636
+    ],
+    [
+     0.0922,
+     0.7707
+    ],
+    [
+     0.0948,
+     0.7724
+    ],
+    [
+     0.1065,
+     0.7733
+    ],
+    [
+     0.1442,
+     0.7724
+    ],
+    [
+     0.1494,
+     0.7582
+    ],
+    [
+     0.1519,
+     0.7449
+    ],
+    [
+     0.1565,
+     0.7307
+    ],
+    [
+     0.1591,
+     0.712
+    ],
+    [
+     0.1591,
+     0.6978
+    ],
+    [
+     0.1565,
+     0.696
+    ],
+    [
+     0.1422,
+     0.6942
+    ]
+   ],
+   "rotation_deg": 2.73,
+   "color": {
+    "name": "pink",
+    "hex": "#F3C8CF"
+   },
+   "column_id": "backlog",
+   "column_confidence": 1.0,
+   "text": "พัฒนาการระบบ\nAI Chat",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "พัฒนาการระบบ"
+    },
+    {
+     "text": "AI Chat"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9995,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-008.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-008.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-009",
+   "bbox": [
+    0.3181,
+    0.2533,
+    0.0645,
+    0.0778
+   ],
+   "polygon": [
+    [
+     0.3279,
+     0.2524
+    ],
+    [
+     0.3266,
+     0.2542
+    ],
+    [
+     0.3273,
+     0.2667
+    ],
+    [
+     0.3227,
+     0.2889
+    ],
+    [
+     0.3201,
+     0.3084
+    ],
+    [
+     0.3182,
+     0.3138
+    ],
+    [
+     0.3182,
+     0.3209
+    ],
+    [
+     0.3312,
+     0.3244
+    ],
+    [
+     0.3468,
+     0.3253
+    ],
+    [
+     0.3623,
+     0.328
+    ],
+    [
+     0.3656,
+     0.3298
+    ],
+    [
+     0.3721,
+     0.3298
+    ],
+    [
+     0.3747,
+     0.3244
+    ],
+    [
+     0.3779,
+     0.2951
+    ],
+    [
+     0.3818,
+     0.2747
+    ],
+    [
+     0.3818,
+     0.2587
+    ],
+    [
+     0.374,
+     0.256
+    ],
+    [
+     0.3578,
+     0.2551
+    ],
+    [
+     0.3519,
+     0.2533
+    ]
+   ],
+   "rotation_deg": 4.82,
+   "color": {
+    "name": "green",
+    "hex": "#CDE0C7"
+   },
+   "column_id": "todo",
+   "column_confidence": 1.0,
+   "text": "ประเมินค่า\nI.O.U",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ประเมินค่า"
+    },
+    {
+     "text": "I.O.U"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9997,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-009.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-009.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-010",
+   "bbox": [
+    0.3097,
+    0.3613,
+    0.0636,
+    0.0714
+   ],
+   "polygon": [
+    [
+     0.3175,
+     0.3627
+    ],
+    [
+     0.3162,
+     0.3644
+    ],
+    [
+     0.3162,
+     0.384
+    ],
+    [
+     0.3143,
+     0.3911
+    ],
+    [
+     0.3136,
+     0.4027
+    ],
+    [
+     0.3117,
+     0.4089
+    ],
+    [
+     0.3097,
+     0.4302
+    ],
+    [
+     0.3123,
+     0.432
+    ],
+    [
+     0.3649,
+     0.4311
+    ],
+    [
+     0.3662,
+     0.4293
+    ],
+    [
+     0.3708,
+     0.4009
+    ],
+    [
+     0.3708,
+     0.3929
+    ],
+    [
+     0.3727,
+     0.3813
+    ],
+    [
+     0.3727,
+     0.3636
+    ],
+    [
+     0.3461,
+     0.3618
+    ]
+   ],
+   "rotation_deg": 0.67,
+   "color": {
+    "name": "purple",
+    "hex": "#B4B0E2"
+   },
+   "column_id": "todo",
+   "column_confidence": 1.0,
+   "text": "ตรวจสอบ\nInference Time",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ตรวจสอบ"
+    },
+    {
+     "text": "Inference Time"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9998,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-010.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-010.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-011",
+   "bbox": [
+    0.3203,
+    0.4752,
+    0.0572,
+    0.0772
+   ],
+   "polygon": [
+    [
+     0.3766,
+     0.4756
+    ],
+    [
+     0.3331,
+     0.4756
+    ],
+    [
+     0.3214,
+     0.4782
+    ],
+    [
+     0.3208,
+     0.5502
+    ],
+    [
+     0.3227,
+     0.552
+    ],
+    [
+     0.3377,
+     0.552
+    ],
+    [
+     0.376,
+     0.5484
+    ],
+    [
+     0.3773,
+     0.5076
+    ]
+   ],
+   "rotation_deg": -2.02,
+   "color": {
+    "name": "green",
+    "hex": "#C3D6B8"
+   },
+   "column_id": "todo",
+   "column_confidence": 1.0,
+   "text": "ระบบ\nแจ้งเตือน",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ระบบ"
+    },
+    {
+     "text": "แจ้งเตือน"
+    }
+   ],
+   "languages": [
+    "th"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-011.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-011.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-012",
+   "bbox": [
+    0.4465,
+    0.2278,
+    0.0632,
+    0.0594
+   ],
+   "polygon": [
+    [
+     0.4552,
+     0.2276
+    ],
+    [
+     0.4526,
+     0.248
+    ],
+    [
+     0.4468,
+     0.272
+    ],
+    [
+     0.4474,
+     0.2818
+    ],
+    [
+     0.4597,
+     0.2844
+    ],
+    [
+     0.4844,
+     0.2844
+    ],
+    [
+     0.4994,
+     0.2862
+    ],
+    [
+     0.5013,
+     0.2836
+    ],
+    [
+     0.5071,
+     0.2622
+    ],
+    [
+     0.5071,
+     0.2578
+    ],
+    [
+     0.5091,
+     0.2507
+    ],
+    [
+     0.5091,
+     0.2382
+    ],
+    [
+     0.4662,
+     0.2276
+    ]
+   ],
+   "rotation_deg": 8.23,
+   "color": {
+    "name": "purple",
+    "hex": "#ADA6D8"
+   },
+   "column_id": "doing",
+   "column_confidence": 0.8969,
+   "text": "ทำ\nPerspective\nCorrection",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ทำ"
+    },
+    {
+     "text": "Perspective"
+    },
+    {
+     "text": "Correction"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9995,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-012.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-012.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-013",
+   "bbox": [
+    0.4549,
+    0.3083,
+    0.0635,
+    0.0604
+   ],
+   "polygon": [
+    [
+     0.4623,
+     0.3084
+    ],
+    [
+     0.4617,
+     0.3191
+    ],
+    [
+     0.4571,
+     0.344
+    ],
+    [
+     0.4565,
+     0.3538
+    ],
+    [
+     0.4552,
+     0.3573
+    ],
+    [
+     0.4558,
+     0.3653
+    ],
+    [
+     0.4922,
+     0.3662
+    ],
+    [
+     0.4994,
+     0.368
+    ],
+    [
+     0.513,
+     0.3671
+    ],
+    [
+     0.5156,
+     0.3493
+    ],
+    [
+     0.5156,
+     0.3342
+    ],
+    [
+     0.5175,
+     0.3209
+    ],
+    [
+     0.5169,
+     0.3102
+    ],
+    [
+     0.4981,
+     0.3084
+    ]
+   ],
+   "rotation_deg": 2.02,
+   "color": {
+    "name": "yellow",
+    "hex": "#EEE1AF"
+   },
+   "column_id": "doing",
+   "column_confidence": 1.0,
+   "text": "Train Segmentation Model",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "Train Segmentation Model"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-013.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-013.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-014",
+   "bbox": [
+    0.4546,
+    0.4072,
+    0.0584,
+    0.0686
+   ],
+   "polygon": [
+    [
+     0.4578,
+     0.4089
+    ],
+    [
+     0.4539,
+     0.4613
+    ],
+    [
+     0.4545,
+     0.4747
+    ],
+    [
+     0.5071,
+     0.4747
+    ],
+    [
+     0.511,
+     0.472
+    ],
+    [
+     0.513,
+     0.4151
+    ],
+    [
+     0.5117,
+     0.4124
+    ],
+    [
+     0.4669,
+     0.4071
+    ],
+    [
+     0.4591,
+     0.4071
+    ]
+   ],
+   "rotation_deg": 2.76,
+   "color": {
+    "name": "purple",
+    "hex": "#BEB8E4"
+   },
+   "column_id": "doing",
+   "column_confidence": 1.0,
+   "text": "บันทึกผลการทดลอง",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "บันทึกผลการทดลอง"
+    }
+   ],
+   "languages": [
+    "th"
+   ],
+   "detection_confidence": 0.9998,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-014.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-014.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-015",
+   "bbox": [
+    0.7097,
+    0.2264,
+    0.0656,
+    0.0703
+   ],
+   "polygon": [
+    [
+     0.7675,
+     0.2267
+    ],
+    [
+     0.7513,
+     0.2258
+    ],
+    [
+     0.739,
+     0.2276
+    ],
+    [
+     0.7104,
+     0.2284
+    ],
+    [
+     0.7097,
+     0.2711
+    ],
+    [
+     0.7123,
+     0.2933
+    ],
+    [
+     0.7149,
+     0.296
+    ],
+    [
+     0.724,
+     0.296
+    ],
+    [
+     0.7318,
+     0.2942
+    ],
+    [
+     0.7338,
+     0.2951
+    ],
+    [
+     0.7591,
+     0.2933
+    ],
+    [
+     0.774,
+     0.2898
+    ],
+    [
+     0.7747,
+     0.2862
+    ],
+    [
+     0.7727,
+     0.28
+    ],
+    [
+     0.7701,
+     0.2622
+    ],
+    [
+     0.7701,
+     0.2533
+    ],
+    [
+     0.7682,
+     0.2453
+    ]
+   ],
+   "rotation_deg": -1.3,
+   "color": {
+    "name": "pink",
+    "hex": "#E8BFC6"
+   },
+   "column_id": "done",
+   "column_confidence": 0.8552,
+   "text": "กำหนดขอบเขตงาน",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "กำหนดขอบเขตงาน"
+    }
+   ],
+   "languages": [
+    "th"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-015.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-015.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-016",
+   "bbox": [
+    0.7689,
+    0.2181,
+    0.0691,
+    0.0734
+   ],
+   "polygon": [
+    [
+     0.8273,
+     0.2187
+    ],
+    [
+     0.8227,
+     0.2178
+    ],
+    [
+     0.8065,
+     0.2204
+    ],
+    [
+     0.7701,
+     0.2231
+    ],
+    [
+     0.7688,
+     0.2249
+    ],
+    [
+     0.7695,
+     0.2409
+    ],
+    [
+     0.7714,
+     0.248
+    ],
+    [
+     0.7721,
+     0.256
+    ],
+    [
+     0.7734,
+     0.2587
+    ],
+    [
+     0.7766,
+     0.2844
+    ],
+    [
+     0.7786,
+     0.2898
+    ],
+    [
+     0.7864,
+     0.2907
+    ],
+    [
+     0.7922,
+     0.2889
+    ],
+    [
+     0.8364,
+     0.2844
+    ],
+    [
+     0.8377,
+     0.2827
+    ],
+    [
+     0.837,
+     0.2729
+    ],
+    [
+     0.8279,
+     0.2382
+    ]
+   ],
+   "rotation_deg": -4.45,
+   "color": {
+    "name": "green",
+    "hex": "#D4E2CB"
+   },
+   "column_id": "done",
+   "column_confidence": 0.7574,
+   "text": "รวบรวม Dataset",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "รวบรวม Dataset"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9995,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-016.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-016.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-017",
+   "bbox": [
+    0.841,
+    0.2118,
+    0.0684,
+    0.0818
+   ],
+   "polygon": [
+    [
+     0.8981,
+     0.2124
+    ],
+    [
+     0.889,
+     0.2124
+    ],
+    [
+     0.8851,
+     0.2142
+    ],
+    [
+     0.8649,
+     0.2178
+    ],
+    [
+     0.8565,
+     0.2178
+    ],
+    [
+     0.8474,
+     0.2204
+    ],
+    [
+     0.8422,
+     0.2204
+    ],
+    [
+     0.8409,
+     0.2222
+    ],
+    [
+     0.8409,
+     0.2409
+    ],
+    [
+     0.8429,
+     0.2471
+    ],
+    [
+     0.8461,
+     0.2702
+    ],
+    [
+     0.8513,
+     0.2916
+    ],
+    [
+     0.8558,
+     0.2924
+    ],
+    [
+     0.8818,
+     0.2871
+    ],
+    [
+     0.9032,
+     0.2853
+    ],
+    [
+     0.9091,
+     0.2827
+    ],
+    [
+     0.9084,
+     0.2729
+    ],
+    [
+     0.9,
+     0.2338
+    ],
+    [
+     0.8994,
+     0.216
+    ]
+   ],
+   "rotation_deg": -7.13,
+   "color": {
+    "name": "pink",
+    "hex": "#E2B4BB"
+   },
+   "column_id": "done",
+   "column_confidence": 0.7148,
+   "text": "ศึกษา Research Paper",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ศึกษา Research Paper"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9999,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-017.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-017.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-018",
+   "bbox": [
+    0.7132,
+    0.3353,
+    0.0646,
+    0.0676
+   ],
+   "polygon": [
+    [
+     0.713,
+     0.336
+    ],
+    [
+     0.713,
+     0.3547
+    ],
+    [
+     0.7175,
+     0.3804
+    ],
+    [
+     0.7188,
+     0.3982
+    ],
+    [
+     0.7201,
+     0.4018
+    ],
+    [
+     0.7773,
+     0.4018
+    ],
+    [
+     0.7773,
+     0.3902
+    ],
+    [
+     0.7734,
+     0.3742
+    ],
+    [
+     0.7714,
+     0.3502
+    ],
+    [
+     0.7727,
+     0.3378
+    ],
+    [
+     0.7714,
+     0.3351
+    ]
+   ],
+   "rotation_deg": 0.64,
+   "color": {
+    "name": "yellow",
+    "hex": "#EFE9AB"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "ออกแบบ AI Pipeline",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ออกแบบ AI Pipeline"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-018.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-018.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-019",
+   "bbox": [
+    0.7775,
+    0.3429,
+    0.0631,
+    0.0716
+   ],
+   "polygon": [
+    [
+     0.7779,
+     0.3449
+    ],
+    [
+     0.7773,
+     0.3742
+    ],
+    [
+     0.7792,
+     0.384
+    ],
+    [
+     0.7799,
+     0.4027
+    ],
+    [
+     0.7818,
+     0.408
+    ],
+    [
+     0.8039,
+     0.4116
+    ],
+    [
+     0.8188,
+     0.4116
+    ],
+    [
+     0.8351,
+     0.4142
+    ],
+    [
+     0.8396,
+     0.4133
+    ],
+    [
+     0.8396,
+     0.3956
+    ],
+    [
+     0.8357,
+     0.3671
+    ],
+    [
+     0.8357,
+     0.3449
+    ],
+    [
+     0.8032,
+     0.3422
+    ],
+    [
+     0.7799,
+     0.3422
+    ]
+   ],
+   "rotation_deg": 0.0,
+   "color": {
+    "name": "purple",
+    "hex": "#B5ABDC"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "สร้าง Synthetic Dataset",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "สร้าง Synthetic Dataset"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9997,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-019.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-019.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-020",
+   "bbox": [
+    0.8437,
+    0.3446,
+    0.0709,
+    0.0704
+   ],
+   "polygon": [
+    [
+     0.9032,
+     0.3449
+    ],
+    [
+     0.8903,
+     0.344
+    ],
+    [
+     0.8799,
+     0.3458
+    ],
+    [
+     0.8571,
+     0.3458
+    ],
+    [
+     0.8481,
+     0.3467
+    ],
+    [
+     0.8442,
+     0.3493
+    ],
+    [
+     0.8435,
+     0.368
+    ],
+    [
+     0.8513,
+     0.4
+    ],
+    [
+     0.8519,
+     0.4062
+    ],
+    [
+     0.8545,
+     0.4142
+    ],
+    [
+     0.9143,
+     0.4116
+    ],
+    [
+     0.9143,
+     0.4036
+    ],
+    [
+     0.9123,
+     0.3991
+    ],
+    [
+     0.9045,
+     0.3671
+    ],
+    [
+     0.9032,
+     0.3564
+    ]
+   ],
+   "rotation_deg": -3.14,
+   "color": {
+    "name": "yellow",
+    "hex": "#F0EAAE"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "ตรวจสอบ Annotation",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "ตรวจสอบ Annotation"
+    }
+   ],
+   "languages": [
+    "th",
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-020.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-020.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-021",
+   "bbox": [
+    0.7039,
+    0.4212,
+    0.0664,
+    0.074
+   ],
+   "polygon": [
+    [
+     0.761,
+     0.4213
+    ],
+    [
+     0.7532,
+     0.4204
+    ],
+    [
+     0.7351,
+     0.4222
+    ],
+    [
+     0.7071,
+     0.4222
+    ],
+    [
+     0.7039,
+     0.424
+    ],
+    [
+     0.7039,
+     0.44
+    ],
+    [
+     0.7065,
+     0.4756
+    ],
+    [
+     0.7084,
+     0.4853
+    ],
+    [
+     0.7084,
+     0.4916
+    ],
+    [
+     0.7097,
+     0.4942
+    ],
+    [
+     0.7312,
+     0.4924
+    ],
+    [
+     0.7545,
+     0.4924
+    ],
+    [
+     0.7688,
+     0.4907
+    ],
+    [
+     0.7695,
+     0.4836
+    ],
+    [
+     0.7649,
+     0.4596
+    ],
+    [
+     0.7649,
+     0.4542
+    ],
+    [
+     0.7617,
+     0.4409
+    ]
+   ],
+   "rotation_deg": -1.95,
+   "color": {
+    "name": "yellow",
+    "hex": "#F0E8A7"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "Label Sticky Note",
+   "text_confidence": 0.0,
+   "lines": [
+    {
+     "text": "Label Sticky Note"
+    }
+   ],
+   "languages": [
+    "en"
+   ],
+   "detection_confidence": 0.9996,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-021.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-021.npy"
+   },
+   "flags": []
+  },
+  {
+   "note_id": "n-022",
+   "bbox": [
+    0.6873,
+    0.5138,
+    0.0355,
+    0.0431
+   ],
+   "polygon": [
+    [
+     0.6922,
+     0.5138
+    ],
+    [
+     0.6903,
+     0.5182
+    ],
+    [
+     0.689,
+     0.5289
+    ],
+    [
+     0.6877,
+     0.5556
+    ],
+    [
+     0.7214,
+     0.5556
+    ],
+    [
+     0.7227,
+     0.5538
+    ],
+    [
+     0.7227,
+     0.5476
+    ],
+    [
+     0.7188,
+     0.5191
+    ],
+    [
+     0.7162,
+     0.5156
+    ],
+    [
+     0.7136,
+     0.5147
+    ]
+   ],
+   "rotation_deg": 8.33,
+   "color": {
+    "name": "yellow",
+    "hex": "#B9B6A9"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "",
+   "text_confidence": 0.0,
+   "detection_confidence": 0.8456,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-022.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-022.npy"
+   },
+   "flags": [
+    "blurry"
+   ]
+  },
+  {
+   "note_id": "n-023",
+   "bbox": [
+    0.7444,
+    0.5149,
+    0.0406,
+    0.0404
+   ],
+   "polygon": [
+    [
+     0.7773,
+     0.5164
+    ],
+    [
+     0.7747,
+     0.5147
+    ],
+    [
+     0.7506,
+     0.5164
+    ],
+    [
+     0.7494,
+     0.5182
+    ],
+    [
+     0.7474,
+     0.5289
+    ],
+    [
+     0.7448,
+     0.5538
+    ],
+    [
+     0.7844,
+     0.5538
+    ],
+    [
+     0.7844,
+     0.5449
+    ]
+   ],
+   "rotation_deg": 0.0,
+   "color": {
+    "name": "yellow",
+    "hex": "#BFBBAD"
+   },
+   "column_id": "done",
+   "column_confidence": 1.0,
+   "text": "",
+   "text_confidence": 0.0,
+   "detection_confidence": 0.6034,
+   "crop_uri": "crops/snap-2026-12-06-prj05/n-023.png",
+   "embedding": {
+    "model": "simple-thumb-hist-v0",
+    "dim": 304,
+    "uri": "emb/snap-2026-12-06-prj05/n-023.npy"
+   },
+   "flags": [
+    "blurry"
+   ]
+  }
+ ]
+}

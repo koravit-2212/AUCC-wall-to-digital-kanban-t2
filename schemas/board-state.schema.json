@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "board-state.schema.json",
+  "title": "BoardState",
+  "description": "สถานะกระดานล่าสุดที่งาน 3 (Board service) ส่งให้งาน 2 ก่อนจับคู่ภาพถัดไป ฟิลด์ของ card ตรงกับที่เอกสารทีมกำหนด: card_id, column_id, text, color, bbox ล่าสุด, embedding ล่าสุด, last_seen_snapshot_id, state (ร่าง v1.0 รอตกลงกับงาน 3)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "board_id",
+    "as_of_snapshot_id",
+    "recent_snapshots",
+    "cards"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "board_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "as_of_snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "ภาพล่าสุดที่ประมวลผลและบันทึกแล้ว  null = กระดานนี้ยังไม่เคยมีภาพ (วันแรก) และ cards, recent_snapshots ต้องว่าง"
+    },
+    "as_of_captured_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "recent_snapshots": {
+      "type": "array",
+      "maxItems": 5,
+      "description": "ภาพที่ประมวลผลแล้วล่าสุด เรียงใหม่สุดก่อน (สูงสุด 5) งาน 2 ใช้นับว่า card หายไปกี่ภาพติดกันและห่างกันกี่วัน",
+      "items": {
+        "type": "object",
+        "required": [
+          "snapshot_id",
+          "captured_at"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "snapshot_id": {
+            "type": "string"
+          },
+          "captured_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "description": "card ทุกใบที่รู้จัก รวมใบที่ state เป็น removed (เพื่อให้ RESTORED จับคู่กลับได้)",
+      "items": {
+        "$ref": "#/$defs/card"
+      }
+    }
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": [
+        "card_id",
+        "state",
+        "column_id",
+        "text",
+        "color",
+        "bbox",
+        "embedding",
+        "last_seen_snapshot_id",
+        "last_seen_at"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "card_id": {
+          "type": "string",
+          "description": "รหัสถาวรของ card ออกโดยงาน 2 ไม่ซ้ำในกระดานเดียวกันและไม่ถูกนำกลับมาใช้"
+        },
+        "state": {
+          "enum": [
+            "active",
+            "removed"
+          ],
+          "description": "active = อยู่บนกระดาน, removed = ถูกดึงออกแล้ว (เก็บไว้เพื่อให้ RESTORED จับคู่กลับได้)  ภาวะ 'หายไปแต่ยังรอ' ไม่ต้องเก็บ งาน 2 คำนวณจาก last_seen_snapshot_id เทียบกับ recent_snapshots"
+        },
+        "column_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "description": "ข้อความปัจจุบันของ card เปลี่ยนเฉพาะเมื่อมี event NEW/EDITED (ห้ามเขียนทับด้วยข้อความ OCR ของ note ทุกวัน เพราะ OCR อ่านผิดได้ งาน 2 เป็นคนแยกว่าอันไหนคือการแก้จริง)"
+        },
+        "color": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "hex": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^#[0-9a-fA-F]{6}$"
+            }
+          }
+        },
+        "bbox": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "ตำแหน่งล่าสุดที่เห็น [x, y, กว้าง, สูง] สัดส่วน 0-1 (คัดลอกจาก note ที่จับคู่ล่าสุด)",
+          "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "embedding": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "ลายมือล่าสุด (คัดลอกฟิลด์ embedding ของ note ที่จับคู่ล่าสุดตามที่งาน 1 ส่งมา) ไฟล์อยู่ในที่เก็บไฟล์ร่วม",
+          "required": [
+            "model",
+            "dim",
+            "uri"
+          ],
+          "properties": {
+            "model": {
+              "type": "string"
+            },
+            "dim": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "uri": {
+              "type": "string"
+            }
+          }
+        },
+        "column_confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1,
+          "description": "ความมั่นใจของคอลัมน์ ณ การพบล่าสุด (คัดลอกจาก note) งาน 2 ใช้ไม่ออก MOVED ปลอมเมื่อค่าเดิมเคยอ่านไม่มั่นใจ ถ้าไม่มีให้เว้นไว้"
+        },
+        "created_snapshot_id": {
+          "type": "string"
+        },
+        "last_seen_snapshot_id": {
+          "type": "string",
+          "description": "ภาพล่าสุดที่ card นี้ถูกจับคู่ (อัปเดตจาก matches ทุกภาพ ไม่ใช่เฉพาะภาพที่มี event)"
+        },
+        "last_seen_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "เวลาถ่ายของภาพนั้น"
+        },
+        "pending_events": {
+          "type": "array",
+          "description": "event ของ card นี้ที่ยังเป็น proposed (ยังไม่มี applied/rejected มาแทน) งาน 2 ใช้ยืนยันหรือล้มล้างเมื่อภาพถัดไปมาถึง",
+          "items": {
+            "type": "object",
+            "required": [
+              "event_id",
+              "type",
+              "snapshot_id"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "event_id": {
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "NEW",
+                  "MOVED",
+                  "EDITED",
+                  "REMOVED",
+                  "RESTORED"
+                ]
+              },
+              "snapshot_id": {
+                "type": "string"
+              },
+              "from_column_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "to_column_id": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

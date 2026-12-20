@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "BoardEvent",
+  "description": "การเปลี่ยนแปลง 1 รายการของ card 1 ใบ (1 บรรทัดใน event-log.jsonl)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "project_id",
+    "board_id",
+    "snapshot_id",
+    "occurred_at",
+    "recorded_at",
+    "type",
+    "card_id",
+    "status",
+    "decision"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "event_id ของ event เดิมที่บรรทัดนี้มาแทน"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "board_id": {
+      "type": "string"
+    },
+    "snapshot_id": {
+      "type": "string"
+    },
+    "prev_snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "เวลาที่ถ่ายภาพที่พบการเปลี่ยนแปลงนี้"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "type": {
+      "enum": [
+        "NEW",
+        "MOVED",
+        "EDITED",
+        "REMOVED",
+        "RESTORED"
+      ]
+    },
+    "card_id": {
+      "type": "string",
+      "description": "รหัสถาวรของ card ออกโดยงาน 2"
+    },
+    "note_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "note ใน snapshot นี้ที่ตรงกับ card (null เมื่อ REMOVED)"
+    },
+    "from_column_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "to_column_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text_before": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text_after": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "color": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "match": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "หลักฐานของการจับคู่ (null เมื่อ NEW)",
+      "required": [
+        "score"
+      ],
+      "properties": {
+        "score": {
+          "$ref": "#/$defs/unit"
+        },
+        "cues": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/unit"
+            },
+            "visual": {
+              "$ref": "#/$defs/unit"
+            },
+            "color": {
+              "$ref": "#/$defs/unit"
+            },
+            "position": {
+              "$ref": "#/$defs/unit"
+            }
+          }
+        },
+        "runner_up_card_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "runner_up_score": {
+          "$ref": "#/$defs/unit"
+        },
+        "method": {
+          "type": "string"
+        }
+      }
+    },
+    "confidence": {
+      "$ref": "#/$defs/unit"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "applied",
+        "rejected"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "required": [
+        "source"
+      ],
+      "properties": {
+        "source": {
+          "enum": [
+            "auto",
+            "human_confirmed",
+            "human_corrected"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "NEW"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "to_column_id",
+          "text_after"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "MOVED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "from_column_id",
+          "to_column_id",
+          "match"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "EDITED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "text_before",
+          "text_after",
+          "match"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "REMOVED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "from_column_id"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "RESTORED"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "to_column_id",
+          "match"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "unit": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

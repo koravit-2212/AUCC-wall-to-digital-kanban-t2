@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "snapshot-result.schema.json",
+  "title": "SnapshotResult",
+  "description": "ผลการประมวลผลภาพ 1 ภาพของงาน 2 ที่ส่งให้งาน 3 ในครั้งเดียว (บันทึกทั้งก้อนหรือไม่บันทึกเลย) ประกอบด้วย event และรายการจับคู่ note→card ของทุก note (ร่าง v1.0 รอตกลงกับงาน 3)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "base_snapshot_id",
+    "processed_at",
+    "events",
+    "matches"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "description": "ต้องตรงกับ snapshotId ใน path"
+    },
+    "base_snapshot_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "as_of_snapshot_id ของสถานะที่ใช้คำนวณ (null = วันแรก) งาน 3 ใช้ตรวจว่าสถานะไม่เปลี่ยนระหว่างรอบ"
+    },
+    "processed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "producer": {
+      "type": "object",
+      "description": "ผู้สร้างผล เพื่อทำซ้ำผลได้",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "params": {
+          "type": "object",
+          "description": "น้ำหนัก/เกณฑ์ที่ใช้"
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "description": "event ของภาพนี้ ตาม event.schema.json  บรรทัดที่ supersedes event เดิมคง snapshot_id และ occurred_at ของภาพที่เกิดเหตุจริง จึงอาจไม่เท่ากับ snapshot_id ข้างบน  card ที่ไม่เปลี่ยนไม่ออก event",
+      "items": {
+        "$ref": "event.schema.json"
+      }
+    },
+    "matches": {
+      "type": "array",
+      "description": "ทุก note ที่ถูกจับคู่กับ card เดิม หรือสร้างเป็น card ใหม่ ในภาพนี้ รวมใบที่ไม่เปลี่ยน  งาน 3 ใช้ note_id ไปอ่าน card-list ของงาน 1 เพื่ออัปเดต bbox/color/embedding/column_confidence/last_seen ของ card  note หนึ่งใบและ card หนึ่งใบปรากฏได้ครั้งเดียว  note ที่ตรวจเจอแต่ไม่ถูกนับเป็น card (เช่น ความมั่นใจต่ำ) ไม่ต้องอยู่ในรายการ",
+      "items": {
+        "type": "object",
+        "required": [
+          "note_id",
+          "card_id"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "note_id": {
+            "type": "string"
+          },
+          "card_id": {
+            "type": "string"
+          },
+          "score": {
+            "$ref": "event.schema.json#/$defs/unit"
+          },
+          "column_id": {
+            "type": "string",
+            "description": "ใส่เฉพาะเมื่องาน 2 ตัดสินว่าคอลัมน์ที่งาน 3 เก็บไว้มาจากการอ่านที่ไม่มั่นใจ (column_confidence ต่ำ) แล้วแก้ให้เป็นค่านี้ โดยไม่ใช่การย้ายจริงจึงไม่มี event  งาน 3 ตั้ง column_id ของ card เป็นค่านี้  ไม่ใส่ = ไม่แก้คอลัมน์"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "description": "สิ่งที่งาน 2 ข้ามหรือสงสัย เช่น note ที่ใช้ลายมือไม่ได้",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

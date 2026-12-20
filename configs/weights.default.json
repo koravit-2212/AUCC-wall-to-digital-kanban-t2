@@ -1,0 +1,8 @@
+{
+  "w_text": 0.35,
+  "w_visual": 0.3,
+  "w_color": 0.1,
+  "w_pos": 0.25,
+  "thr": 0.5,
+  "grace": 2
+}

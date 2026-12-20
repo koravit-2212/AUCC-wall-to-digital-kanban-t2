@@ -1,0 +1,937 @@
+{
+  "schema_version": "1.0",
+  "snapshot": {
+    "snapshot_id": "snap-2026-11-09-prj01",
+    "project_id": "prj01",
+    "board_id": "board-prj01",
+    "captured_at": "2026-11-09T09:25:00+07:00",
+    "uploaded_by": "member-04",
+    "image": {
+      "uri": "raw/prj01/2026-11-09.jpg",
+      "width": 4032,
+      "height": 3024
+    },
+    "rectified_image": {
+      "uri": "rect/prj01/2026-11-09.jpg",
+      "width": 3000,
+      "height": 2000
+    },
+    "models": {
+      "segmentation": "sim",
+      "ocr": "sim-ocr-cer20",
+      "embedding": "sim-note-emb-v0"
+    }
+  },
+  "columns": [
+    {
+      "column_id": "backlog",
+      "name": "Backlog",
+      "order": 0,
+      "bbox": [
+        0.0,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "confidence": 0.98
+    },
+    {
+      "column_id": "todo",
+      "name": "To Do",
+      "order": 1,
+      "bbox": [
+        0.2,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "confidence": 0.98
+    },
+    {
+      "column_id": "doing",
+      "name": "Doing",
+      "order": 2,
+      "bbox": [
+        0.4,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "confidence": 0.98
+    },
+    {
+      "column_id": "review",
+      "name": "Review",
+      "order": 3,
+      "bbox": [
+        0.6,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "confidence": 0.98
+    },
+    {
+      "column_id": "done",
+      "name": "Done",
+      "order": 4,
+      "bbox": [
+        0.8,
+        0.0,
+        0.2,
+        1.0
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "cards": [
+    {
+      "note_id": "n-001",
+      "bbox": [
+        0.2026,
+        0.1764,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.2066,
+          0.1737
+        ],
+        [
+          0.2914,
+          0.1792
+        ],
+        [
+          0.2836,
+          0.299
+        ],
+        [
+          0.1988,
+          0.2935
+        ]
+      ],
+      "rotation_deg": 3.7166,
+      "color": {
+        "name": "blue",
+        "hex": "#8DCBF2"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.99,
+      "text": "ทดสลบ",
+      "text_raw": "ทดสลบ",
+      "text_confidence": 0.5405,
+      "lines": [
+        {
+          "text": "ทดสลบ",
+          "confidence": 0.5405
+        }
+      ],
+      "languages": [
+        "th"
+      ],
+      "detection_confidence": 0.8692,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-001.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-001.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-002",
+      "bbox": [
+        0.5989,
+        0.7777,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.5929,
+          0.7825
+        ],
+        [
+          0.6774,
+          0.7736
+        ],
+        [
+          0.69,
+          0.893
+        ],
+        [
+          0.6054,
+          0.9018
+        ]
+      ],
+      "rotation_deg": -5.9921,
+      "color": {
+        "name": "yellow",
+        "hex": "#EEC656"
+      },
+      "column_id": "review",
+      "column_confidence": 0.99,
+      "text": "เขียน API user",
+      "text_raw": "แขพยน AmI uxer",
+      "text_confidence": 0.3335,
+      "lines": [
+        {
+          "text": "เขียน API user",
+          "confidence": 0.3335
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8844,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-002.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-002.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-003",
+      "bbox": [
+        0.0987,
+        0.6192,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.0958,
+          0.6214
+        ],
+        [
+          0.1807,
+          0.6172
+        ],
+        [
+          0.1865,
+          0.7371
+        ],
+        [
+          0.1016,
+          0.7412
+        ]
+      ],
+      "rotation_deg": -2.7974,
+      "color": {
+        "name": "yellow",
+        "hex": "#FFE05A"
+      },
+      "column_id": "backlog",
+      "column_confidence": 0.99,
+      "text": "ออกแบ UI dashboard",
+      "text_raw": "ออกแป UI dashboand",
+      "text_confidence": 0.6111,
+      "lines": [
+        {
+          "text": "ออกแบ UI dashboard",
+          "confidence": 0.6111
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8958,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-003.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-003.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-004",
+      "bbox": [
+        0.915,
+        0.4919,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.9197,
+          0.4889
+        ],
+        [
+          1.0,
+          0.4953
+        ],
+        [
+          0.9953,
+          0.615
+        ],
+        [
+          0.9106,
+          0.6086
+        ]
+      ],
+      "rotation_deg": 4.3321,
+      "color": {
+        "name": "blue",
+        "hex": "#91C3ED"
+      },
+      "column_id": "done",
+      "column_confidence": 0.99,
+      "text": "ั้ง repo",
+      "text_raw": "ั้ง reepa",
+      "text_confidence": 0.2488,
+      "lines": [
+        {
+          "text": "ั้ง repo",
+          "confidence": 0.2488
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8957,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-004.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-004.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-005",
+      "bbox": [
+        0.6888,
+        0.0193,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.6887,
+          0.0194
+        ],
+        [
+          0.7737,
+          0.0192
+        ],
+        [
+          0.774,
+          0.1392
+        ],
+        [
+          0.689,
+          0.1394
+        ]
+      ],
+      "rotation_deg": -0.1315,
+      "color": {
+        "name": "yellow",
+        "hex": "#F7DE4B"
+      },
+      "column_id": "review",
+      "column_confidence": 0.99,
+      "text": "ออถแบบ DB",
+      "text_raw": "ออถแปบ B",
+      "text_confidence": 0.2311,
+      "lines": [
+        {
+          "text": "ออถแบบ DB",
+          "confidence": 0.2311
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.9296,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-005.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-005.npy"
+      },
+      "flags": []
+    },
+    {
+      "note_id": "n-006",
+      "bbox": [
+        0.1675,
+        0.778,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.1734,
+          0.7742
+        ],
+        [
+          0.258,
+          0.7823
+        ],
+        [
+          0.2466,
+          0.9017
+        ],
+        [
+          0.162,
+          0.8937
+        ]
+      ],
+      "rotation_deg": 5.4416,
+      "color": {
+        "name": "blue",
+        "hex": "#8FBDE3"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.5022,
+      "text": "ทำ C1 pifeline",
+      "text_raw": "บำ C1 pife1ine",
+      "text_confidence": 0.3593,
+      "lines": [
+        {
+          "text": "ทำ C1 pifeline",
+          "confidence": 0.3593
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.941,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-006.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-006.npy"
+      },
+      "flags": []
+    },
+    {
+      "note_id": "n-007",
+      "bbox": [
+        0.2975,
+        0.1876,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.2924,
+          0.1916
+        ],
+        [
+          0.3771,
+          0.1842
+        ],
+        [
+          0.3876,
+          0.3037
+        ],
+        [
+          0.3029,
+          0.3111
+        ]
+      ],
+      "rotation_deg": -5.0246,
+      "color": {
+        "name": "pink",
+        "hex": "#F1AECF"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.99,
+      "text": "แก้บั๊ก หน้ regiister",
+      "text_raw": "แก้บั๊ก หนซ regiister",
+      "text_confidence": 0.6762,
+      "lines": [
+        {
+          "text": "แก้บั๊ก หน้ regiister",
+          "confidence": 0.6762
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8941,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-007.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-007.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-008",
+      "bbox": [
+        0.6897,
+        0.173,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.6959,
+          0.1691
+        ],
+        [
+          0.7805,
+          0.1775
+        ],
+        [
+          0.7685,
+          0.2969
+        ],
+        [
+          0.684,
+          0.2885
+        ]
+      ],
+      "rotation_deg": 5.7173,
+      "color": {
+        "name": "yellow",
+        "hex": "#E0DE5C"
+      },
+      "column_id": "review",
+      "column_confidence": 0.99,
+      "text": "วมวิวโ้ด auth",
+      "text_raw": "วมวิวโ้ด avth",
+      "text_confidence": 0.349,
+      "lines": [
+        {
+          "text": "วมวิวโ้ด auth",
+          "confidence": 0.349
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.9034,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-008.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-008.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-009",
+      "bbox": [
+        0.8201,
+        0.3459,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.8205,
+          0.3456
+        ],
+        [
+          0.9055,
+          0.3463
+        ],
+        [
+          0.9046,
+          0.4663
+        ],
+        [
+          0.8196,
+          0.4656
+        ]
+      ],
+      "rotation_deg": 0.4234,
+      "color": {
+        "name": "white",
+        "hex": "#F4FEE6"
+      },
+      "column_id": "done",
+      "column_confidence": 0.99,
+      "text": "ประชุมม kldkoff",
+      "text_raw": "ปวะอมม kldkah",
+      "text_confidence": 0.2,
+      "lines": [
+        {
+          "text": "ประชุมม kldkoff",
+          "confidence": 0.2
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.9009,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-009.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-009.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-010",
+      "bbox": [
+        0.4128,
+        0.5043,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.406,
+          0.5098
+        ],
+        [
+          0.4904,
+          0.4996
+        ],
+        [
+          0.5047,
+          0.6188
+        ],
+        [
+          0.4203,
+          0.6289
+        ]
+      ],
+      "rotation_deg": -6.8486,
+      "color": {
+        "name": "yellow",
+        "hex": "#FFD74E"
+      },
+      "column_id": "doing",
+      "column_confidence": 0.99,
+      "text": "หน้า lbin",
+      "text_raw": "หน้า lbin",
+      "text_confidence": 0.5551,
+      "lines": [
+        {
+          "text": "หน้า lbin",
+          "confidence": 0.5551
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8996,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-010.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-010.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-011",
+      "bbox": [
+        0.0203,
+        0.1807,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.0228,
+          0.1789
+        ],
+        [
+          0.1077,
+          0.1825
+        ],
+        [
+          0.1027,
+          0.3024
+        ],
+        [
+          0.0178,
+          0.2988
+        ]
+      ],
+      "rotation_deg": 2.3995,
+      "color": {
+        "name": "yellow",
+        "hex": "#F7D465"
+      },
+      "column_id": "backlog",
+      "column_confidence": 0.99,
+      "text": "แชื่อม gayment",
+      "text_raw": "แชืหอม gayment",
+      "text_confidence": 0.5091,
+      "lines": [
+        {
+          "text": "แชื่อม gayment",
+          "confidence": 0.5091
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.9131,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-011.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-011.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-012",
+      "bbox": [
+        0.2184,
+        0.3236,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.2213,
+          0.3217
+        ],
+        [
+          0.3062,
+          0.3257
+        ],
+        [
+          0.3006,
+          0.4456
+        ],
+        [
+          0.2157,
+          0.4416
+        ]
+      ],
+      "rotation_deg": 2.6742,
+      "color": {
+        "name": "pink",
+        "hex": "#FFADCB"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.99,
+      "text": "แก้บั๊ก",
+      "text_raw": "แถ้บบั๊ก",
+      "text_confidence": 0.3265,
+      "lines": [
+        {
+          "text": "แก้บั๊ก",
+          "confidence": 0.3265
+        }
+      ],
+      "languages": [
+        "th"
+      ],
+      "detection_confidence": 0.8647,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-012.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-012.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-013",
+      "bbox": [
+        0.5675,
+        0.3368,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.5701,
+          0.335
+        ],
+        [
+          0.655,
+          0.3386
+        ],
+        [
+          0.6499,
+          0.4585
+        ],
+        [
+          0.565,
+          0.4549
+        ]
+      ],
+      "rotation_deg": 2.4464,
+      "color": {
+        "name": "pink",
+        "hex": "#E398BF"
+      },
+      "column_id": "review",
+      "column_confidence": 0.4725,
+      "text": "ก้บั๊ก หป้า loyih",
+      "text_raw": "กบ๊ก หป้า lloyiih",
+      "text_confidence": 0.2,
+      "lines": [
+        {
+          "text": "ก้บั๊ก หป้า loyih",
+          "confidence": 0.2
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.9002,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-013.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-013.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-014",
+      "bbox": [
+        0.21,
+        0.0178,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.2071,
+          0.02
+        ],
+        [
+          0.2919,
+          0.0157
+        ],
+        [
+          0.298,
+          0.1355
+        ],
+        [
+          0.2131,
+          0.1398
+        ]
+      ],
+      "rotation_deg": -2.8949,
+      "color": {
+        "name": "green",
+        "hex": "#92DB92"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.99,
+      "text": "ทดสสอบ",
+      "text_raw": "ทคสสอบ",
+      "text_confidence": 0.2,
+      "lines": [
+        {
+          "text": "ทดสสอบ",
+          "confidence": 0.2
+        }
+      ],
+      "languages": [
+        "th"
+      ],
+      "detection_confidence": 0.877,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-014.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-014.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    },
+    {
+      "note_id": "n-015",
+      "bbox": [
+        0.2934,
+        0.0353,
+        0.085,
+        0.12
+      ],
+      "polygon": [
+        [
+          0.2951,
+          0.0341
+        ],
+        [
+          0.3801,
+          0.0365
+        ],
+        [
+          0.3768,
+          0.1565
+        ],
+        [
+          0.2918,
+          0.1541
+        ]
+      ],
+      "rotation_deg": 1.6009,
+      "color": {
+        "name": "blue",
+        "hex": "#82E0EE"
+      },
+      "column_id": "todo",
+      "column_confidence": 0.99,
+      "text": "เขียน README",
+      "text_raw": "เขียน REA0ME",
+      "text_confidence": 0.8063,
+      "lines": [
+        {
+          "text": "เขียน README",
+          "confidence": 0.8063
+        }
+      ],
+      "languages": [
+        "th",
+        "en"
+      ],
+      "detection_confidence": 0.8848,
+      "crop_uri": "crops/snap-2026-11-09-prj01/n-015.png",
+      "embedding": {
+        "model": "sim-note-emb-v0",
+        "dim": 128,
+        "uri": "emb/snap-2026-11-09-prj01/n-015.npy"
+      },
+      "flags": [
+        "blurry"
+      ]
+    }
+  ]
+}

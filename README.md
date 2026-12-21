@@ -18,7 +18,7 @@
 │   ├── events.py           สร้าง event / เขียน event-log
 │   ├── daily.py            โหมดรายวัน: process_snapshot (สถานะงาน 3 + ความจำ -> ผลของภาพเดียว)
 │   ├── memory.py           ความจำเสริมของงาน 2 (แคชตรวจด้วย fingerprint)
-│   ├── board_rules.py      กฎอัปเดตสถานะกระดานตาม api/PROPOSAL.md
+│   ├── board_rules.py      กฎอัปเดตสถานะกระดานเมื่อได้รับผลของแต่ละภาพ
 │   ├── mock_track3.py      งาน 3 จำลอง (GET state / PUT result) ไว้ทดสอบ
 │   ├── config.py           ค่าเริ่มต้นและการโหลด --config
 │   └── cli.py              บรรทัดคำสั่ง

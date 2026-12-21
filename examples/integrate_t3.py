@@ -16,7 +16,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))  # ไม่ต้องติดตั้ง
 
-from temporal_sync.board_rules import apply_result   # กฎอัปเดตกระดานเดียวกับข้อ 3 ของ api/PROPOSAL.md
+from temporal_sync.board_rules import apply_result   # กฎอัปเดตกระดานเดียวกับที่ตกลงกับงาน 3
 from temporal_sync.config import DEFAULTS
 from temporal_sync.daily import process_snapshot
 from temporal_sync.io_loader import load_doc
